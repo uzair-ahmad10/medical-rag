@@ -1,0 +1,30 @@
+# Core
+fastapi
+uvicorn[standard]
+pydantic-settings 
+python-dotenv
+
+# LangChain & RAG
+langchain
+langchain-openai
+langchain-community
+langchain-qdrant
+
+# Frontend
+chainlit
+
+# Data & utils
+pypdf 
+tiktoken 
+redis
+httpx
+
+# Evals
+ragas
+datasets
+
+# Dev / quality
+pytest
+pytest-asyncio
+ruff
+black
