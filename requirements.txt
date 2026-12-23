@@ -6,15 +6,15 @@ python-dotenv
 
 # LangChain & RAG
 langchain
-langchain-openai
 langchain-community
 langchain-qdrant
+langchain-text-splitters
+langchain-google-genai
 
 # Frontend
 chainlit
 
 # Data & utils
-pypdf 
 tiktoken 
 redis
 httpx
@@ -28,3 +28,6 @@ pytest
 pytest-asyncio
 ruff
 black
+
+# llama parse
+llama-cloud

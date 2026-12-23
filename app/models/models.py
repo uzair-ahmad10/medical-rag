@@ -1,11 +1,11 @@
 from pydantic import BaseModel, Field
-from typing import Optional, List
+from typing import Optional, List, Literal
 
 
 class ChatRequest(BaseModel):
     query: str = Field(..., min_length=3, max_length=2000)
     session_id: Optional[str] = None
-    top_k: Optional[int] = None
+    top_k: Optional[int] = Field(default=None, ge=1, le=50)
 
 class Source(BaseModel):
     content: str
@@ -28,7 +28,7 @@ class FeedbackRequest(BaseModel):
     comment: Optional[str] = None
 
 class HealthResponse(BaseModel):
-    status: str
+    status: Literal["ok", "degraded", "down"]
     version: str
     qdrant: str
     redis: str

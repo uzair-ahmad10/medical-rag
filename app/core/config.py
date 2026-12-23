@@ -18,15 +18,18 @@ class Settings(BaseSettings):
     redis_url: str
 
     # App
-    APP_ENV: str
-    LOG_LEVEL: str
-    API_PREFIX: str
-    CORS_ORIGINS: str
+    app_env: str
+    log_level: str
+    api_prefix: str
+    cors_origins: str
 
     # Safety
     max_tokens: int
-    retreival_top_k: int
+    retrieval_top_k: int
     rerank_top_k: int
+
+    # Framework API Key
+    llama_cloud_api_key: str
 
 @lru_cache
 def get_settings()-> Settings:
